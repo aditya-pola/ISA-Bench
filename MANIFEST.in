@@ -1,0 +1,4 @@
+include README.md CHANGELOG.md CITATION.cff benchmark_manifest.json requirements.txt
+recursive-include examples *
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod]

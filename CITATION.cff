@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use ISA-Bench, please cite the paper below."
+title: "ISA-Bench"
+version: 0.1.0
+date-released: 2026-11-26
+repository-code: "https://github.com/aditya-pola/ISA-Bench"
+authors:
+  - family-names: Pola
+    given-names: Aditya
+    affiliation: "IIT Hyderabad"
+  - family-names: Majumdar
+    given-names: Arkaprava
+    affiliation: "IIT Hyderabad"
+  - family-names: Balasubramanian
+    given-names: Vineeth N.
+    affiliation: "IIT Hyderabad; Microsoft Research India"
+preferred-citation:
+  type: article
+  title: "ISA-Bench: A Benchmark for Computational Reasoning Across Instruction Set Architectures"
+  authors:
+    - family-names: Pola
+      given-names: Aditya
+    - family-names: Majumdar
+      given-names: Arkaprava
+    - family-names: Balasubramanian
+      given-names: Vineeth N.
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.22878"
+  url: "https://arxiv.org/abs/2609.22878"

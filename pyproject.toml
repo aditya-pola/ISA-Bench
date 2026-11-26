@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isa-bench"
+version = "0.1.0"
+description = "ISA-Bench: a benchmark for computational reasoning across instruction set architectures"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND LGPL-3.0-or-later"
+authors = [
+  { name = "Aditya Pola" },
+  { name = "Arkaprava Majumdar" },
+  { name = "Vineeth N. Balasubramanian" },
+]
+keywords = [
+  "benchmark",
+  "llm",
+  "code-generation",
+  "reasoning",
+  "instruction-set-architecture",
+  "assembly",
+  "openenv",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+  "pydantic>=2.0,<3.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=7.4,<9.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/aditya-pola/ISA-Bench"
+Repository = "https://github.com/aditya-pola/ISA-Bench"
+Issues = "https://github.com/aditya-pola/ISA-Bench/issues"
+Changelog = "https://github.com/aditya-pola/ISA-Bench/blob/main/CHANGELOG.md"
+Paper = "https://arxiv.org/abs/2609.22878"
+
+[project.scripts]
+isa-bench = "isa_bench.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["isa_bench*"]
+
+[tool.setuptools.package-data]
+isa_bench = [
+  "**/*.json",
+  "**/*.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
