@@ -44,7 +44,7 @@ test = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/aditya-pola/ISA-Bench"
+Homepage = "https://aditya-pola.github.io/ISA-Bench"
 Repository = "https://github.com/aditya-pola/ISA-Bench"
 Issues = "https://github.com/aditya-pola/ISA-Bench/issues"
 Changelog = "https://github.com/aditya-pola/ISA-Bench/blob/main/CHANGELOG.md"

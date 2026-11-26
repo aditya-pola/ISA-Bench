@@ -4,12 +4,13 @@
 
 ### A Benchmark for Computational Reasoning Across Instruction Set Architectures
 
-**[Aditya Pola](https://github.com/aditya-pola)<sup>1</sup> · Arkaprava Majumdar<sup>1</sup> · Vineeth N. Balasubramanian<sup>1,2</sup>**
+**[Aditya Pola](https://aditya-pola.github.io)<sup>1</sup> · [Arkaprava Majumdar](https://github.com/uncertainity)<sup>1</sup> · [Vineeth N. Balasubramanian](https://people.iith.ac.in/vineethnb/)<sup>1,2</sup>**
 
 <sup>1</sup>IIT Hyderabad &nbsp;&nbsp; <sup>2</sup>Microsoft Research India
 
 **EACL 2027**
 
+[![Project Page](https://img.shields.io/badge/Project-Page-green.svg)](https://aditya-pola.github.io/ISA-Bench)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.22878-b31b1b.svg)](https://arxiv.org/abs/2609.22878)
 [![Paper](https://img.shields.io/badge/PDF-paper-blue.svg)](https://arxiv.org/pdf/2609.22878)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)

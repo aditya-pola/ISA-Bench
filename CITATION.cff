@@ -4,6 +4,7 @@ title: "ISA-Bench"
 version: 0.1.0
 date-released: 2026-11-26
 repository-code: "https://github.com/aditya-pola/ISA-Bench"
+url: "https://aditya-pola.github.io/ISA-Bench"
 authors:
   - family-names: Pola
     given-names: Aditya
